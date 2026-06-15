@@ -1,0 +1,16 @@
+*.sh
+*.pkl
+*.out
+*.err
+*.pyc
+__pycache__/
+*.idea
+.DS_Store
+output
+output*/
+pcdCache/
+
+# Local hidden files/directories
+.*
+!.gitignore
+!.git/

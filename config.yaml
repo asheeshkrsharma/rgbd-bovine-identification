@@ -1,0 +1,28 @@
+name: opencows
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pytorch=2.1.0
+  - torchvision=0.16.0
+  - torchaudio=2.1.0
+  - pytorch-cuda=12.1
+  - numpy=1.26.4
+  - scipy=1.11
+  - scikit-learn=1.3.0
+  - scikit-image=0.19.3
+  - matplotlib=3.7
+  - seaborn=0.13.2
+  - pillow=10.2.0
+  - tqdm=4.65
+  - faiss=1.7.4
+  - pyyaml=6.0.1
+  - pip:
+      - open3d==0.18.0
+      - opencv-python-headless==4.10.0.84
+      - pytorch-metric-learning==2.3.0
+      - mmcv==1.5.0
